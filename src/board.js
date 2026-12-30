@@ -10,11 +10,11 @@ export function createBoard(rows, cols) {
     return matrix;
 }
 export function printBoard(board) {
-    const a = board[0].length;
+    const a = board[0].length;//
     const rowsLine = '┼' + '───┼'.repeat(a);
     console.log(rowsLine);
     for (let i = 0; i < board.length; i++) {
-        console.log ('│' + board[i].join('│') + '│');
+        console.log ('│' + board[i].join('│') + '│');//
         console.log(rowsLine);
     }
 }
