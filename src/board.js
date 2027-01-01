@@ -4,7 +4,7 @@ export function createBoard(rows, cols) {
         matrix[i] = [];
         for (let j = 0; j < cols; j++) {
             matrix[i][j] = '   ';
-            
+
         }
     }
     return matrix;
@@ -14,7 +14,7 @@ export function printBoard(board) {
     const rowsLine = '┼' + '───┼'.repeat(a);
     console.log(rowsLine);
     for (let i = 0; i < board.length; i++) {
-        console.log ('│' + board[i].join('│') + '│');//
+        console.log('│' + board[i].join('│') + '│');//
         console.log(rowsLine);
     }
 }
